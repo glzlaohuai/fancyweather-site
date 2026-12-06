@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FancyWeather：為 Mac 桌面帶來動態天氣</title>
+<meta name="description" content="積在視窗和 Dock 上的雪、雨、雷暴、秋葉和彩燈，直接呈現在你的 Mac 桌面上。一款適用於 macOS 15 或以上版本的選單列 App。">
+<link rel="canonical" href="https://fancyweather.hiimobapps.cn/zh-hant/">
+<link rel="alternate" hreflang="en" href="https://fancyweather.hiimobapps.cn/">
+<link rel="alternate" hreflang="zh-Hans" href="https://fancyweather.hiimobapps.cn/zh/">
+<link rel="alternate" hreflang="zh-Hant" href="https://fancyweather.hiimobapps.cn/zh-hant/">
+<link rel="alternate" hreflang="ja" href="https://fancyweather.hiimobapps.cn/ja/">
+<link rel="alternate" hreflang="ko" href="https://fancyweather.hiimobapps.cn/ko/">
+<link rel="alternate" hreflang="de" href="https://fancyweather.hiimobapps.cn/de/">
+<link rel="alternate" hreflang="fr" href="https://fancyweather.hiimobapps.cn/fr/">
+<link rel="alternate" hreflang="es" href="https://fancyweather.hiimobapps.cn/es/">
+<link rel="alternate" hreflang="x-default" href="https://fancyweather.hiimobapps.cn/">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<meta name="theme-color" content="#0B1026">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FancyWeather">
+<meta property="og:title" content="FancyWeather：為 Mac 桌面帶來動態天氣">
+<meta property="og:description" content="積在視窗和 Dock 上的雪、雨、雷暴、秋葉和彩燈，直接呈現在你的 Mac 桌面上。一款適用於 macOS 15 或以上版本的選單列 App。">
+<meta property="og:url" content="https://fancyweather.hiimobapps.cn/zh-hant/">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://fancyweather.hiimobapps.cn/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/assets/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://fancyweather.hiimobapps.cn/#website", "name": "FancyWeather", "url": "https://fancyweather.hiimobapps.cn/", "inLanguage": ["en", "zh-Hans", "zh-Hant", "ja", "ko", "de", "fr", "es"]}, {"@type": "WebPage", "@id": "https://fancyweather.hiimobapps.cn/zh-hant/#webpage", "url": "https://fancyweather.hiimobapps.cn/zh-hant/", "name": "FancyWeather：為 Mac 桌面帶來動態天氣", "description": "積在視窗和 Dock 上的雪、雨、雷暴、秋葉和彩燈，直接呈現在你的 Mac 桌面上。一款適用於 macOS 15 或以上版本的選單列 App。", "inLanguage": "zh-Hant", "isPartOf": {"@id": "https://fancyweather.hiimobapps.cn/#website"}}, {"@type": "SoftwareApplication", "name": "FancyWeather", "operatingSystem": "macOS 15.0", "applicationCategory": "LifestyleApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "hiimobapps"}}]}</script>
+</head>
+<body class="page-index">
+<canvas id="snow" aria-hidden="true"></canvas>
+<header class="bar"><div class="wrap bar-in">
+<a class="brand" href="/zh-hant/"><img src="/assets/icon-256.png" alt="" width="32" height="32"><span>FancyWeather</span></a>
+<nav><a class="nav-feat" href="/zh-hant/#features">功能</a><a href="/zh-hant/support/">支援</a><a href="/zh-hant/privacy/">隱私權</a>
+<details class="langs"><summary aria-label="語言">繁體中文</summary><ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li></ul></details></nav>
+</div><div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></header>
+<main>
+<section class="hero"><div class="wrap hero-in">
+<img class="hero-icon" src="/assets/icon.png" alt="FancyWeather" width="160" height="160">
+<p class="kicker">適用於 Mac · macOS 15 或以上版本</p>
+<h1>為 Mac 桌面帶來動態天氣</h1>
+<p class="lead">積在視窗和 Dock 上的雪、雨、風和彩燈，直接呈現在你的桌面上。FancyWeather 安靜地待在選單列裡，從不打擾你工作。</p>
+<div class="actions"><a class="btn primary" href="https://apps.apple.com/app/id6843554553"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-4zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>前往 Mac App Store 下載</a><a class="btn" href="/zh-hant/support/">取得支援</a></div>
+</div>
+<div class="ground" aria-hidden="true"></div></section>
+<section id="features" class="wrap features"><h2>目光所及，處處有天氣</h2><div class="grid"><article><span class="ico" aria-hidden="true">❄</span><h3>會堆積的雪</h3><p>雪會積在視窗頂端、Dock 上和螢幕底部。一陣風就能把它吹散；拖動視窗時，積雪會顫動著滑落。</p></article><article><span class="ico" aria-hidden="true">☁</span><h3>雨、風與雷暴</h3><p>毛毛雨、伴隨閃電的雷暴、隨風飛舞的秋葉、飄過的雲朵和薄霧，全部由 Metal 流暢繪製。</p></article><article><span class="ico" aria-hidden="true">✦</span><h3>彩燈</h3><p>彩燈掛在選單列下方，隨風搖擺。可選擇多種配色和閃爍方式，用游標輕輕拂過也會晃動。</p></article><article><span class="ico" aria-hidden="true">➶</span><h3>跟著游標互動</h3><p>用游標掃去積雪、攪動飄落的雪花，或按一下桌面空白處吹起一陣風。</p></article><article><span class="ico" aria-hidden="true">♫</span><h3>聆聽天氣</h3><p>可選的環境音，即時合成：雨聲、風聲、落雪、樹葉沙沙、閃電後的雷鳴和積雪滑落。預設關閉，需要時再開啟。</p></article><article><span class="ico" aria-hidden="true">◐</span><h3>省電友善</h3><p>使用電池、開啟低耗電模式、機器過熱，或遊戲及你排除的 App 位於最前方時，會自動暫停或降低畫質。Mac 鎖定或睡眠時停止執行。</p></article><article><span class="ico" aria-hidden="true">↖</span><h3>從不礙事</h3><p>效果不會擋住任何點按。FancyWeather 只顯示在選單列中，沒有 Dock 圖像，還可以在截圖和螢幕錄製中隱藏。</p></article><article><span class="ico" aria-hidden="true">✓</span><h3>無需授權</h3><p>它只需要知道視窗的位置，因此不必開啟螢幕錄製或輔助使用權限。</p></article><article><span class="ico" aria-hidden="true">文</span><h3>說你的語言</h3><p>支援英文、德文、西班牙文、法文、日文、韓文，以及簡體和繁體中文。</p></article></div></section>
+<section id="weather" class="wrap weather"><h2>選擇天氣</h2><p class="lead">七種場景，從寧靜的晴夜到呼嘯的暴風雪。</p><ul class="presets"><li class="preset p-light_snow"><span class="sky" aria-hidden="true"></span><strong>小雪</strong><em>免費</em></li><li class="preset p-clear_night"><span class="sky" aria-hidden="true"></span><strong>晴夜</strong><em>免費</em></li><li class="preset p-snowfall"><span class="sky" aria-hidden="true"></span><strong>降雪</strong><em>App 內購買</em></li><li class="preset p-blizzard"><span class="sky" aria-hidden="true"></span><strong>暴風雪</strong><em>App 內購買</em></li><li class="preset p-drizzle"><span class="sky" aria-hidden="true"></span><strong>毛毛雨</strong><em>App 內購買</em></li><li class="preset p-thunderstorm"><span class="sky" aria-hidden="true"></span><strong>雷暴</strong><em>App 內購買</em></li><li class="preset p-windy_autumn"><span class="sky" aria-hidden="true"></span><strong>秋風</strong><em>App 內購買</em></li></ul>
+<p class="fine">「小雪」和「晴夜」免費。其他天氣都可以試用一分鐘，之後可透過選購的一次性 App 內購買單獨解鎖，或購買「全部天氣」一次解鎖全部。</p></section>
+<section class="wrap private"><div class="panel"><h2>你的桌面，只屬於你</h2><p>不需要帳號，沒有廣告、分析和追蹤。FancyWeather 本身不發出任何網路要求：天氣是你選擇的場景，而不是天氣預報。視窗位置只在你的 Mac 上讀取，用來擺放積雪，絕不會離開你的 Mac。</p><a href="/zh-hant/privacy/">閱讀隱私權政策 →</a></div></section>
+</main>
+<footer class="foot"><div class="wrap foot-in">
+<span>© 2026 hiimobapps</span>
+<span><a href="/zh-hant/privacy/">隱私權</a> · <a href="/zh-hant/support/">支援</a> · 聯絡: <a href="mailto:494763134@qq.com">494763134@qq.com</a></span>
+</div></footer>
+<script src="/assets/snow.js" defer></script>
+</body>
+</html>

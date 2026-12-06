@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FancyWeather: Mac 데스크탑을 위한 움직이는 날씨</title>
+<meta name="description" content="윈도우와 Dock에 쌓이는 눈, 비, 뇌우, 가을 낙엽과 꼬마전구를 Mac 데스크탑에서 바로 즐겨 보세요. macOS 15 이상을 위한 메뉴 막대 앱입니다.">
+<link rel="canonical" href="https://fancyweather.hiimobapps.cn/ko/">
+<link rel="alternate" hreflang="en" href="https://fancyweather.hiimobapps.cn/">
+<link rel="alternate" hreflang="zh-Hans" href="https://fancyweather.hiimobapps.cn/zh/">
+<link rel="alternate" hreflang="zh-Hant" href="https://fancyweather.hiimobapps.cn/zh-hant/">
+<link rel="alternate" hreflang="ja" href="https://fancyweather.hiimobapps.cn/ja/">
+<link rel="alternate" hreflang="ko" href="https://fancyweather.hiimobapps.cn/ko/">
+<link rel="alternate" hreflang="de" href="https://fancyweather.hiimobapps.cn/de/">
+<link rel="alternate" hreflang="fr" href="https://fancyweather.hiimobapps.cn/fr/">
+<link rel="alternate" hreflang="es" href="https://fancyweather.hiimobapps.cn/es/">
+<link rel="alternate" hreflang="x-default" href="https://fancyweather.hiimobapps.cn/">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<meta name="theme-color" content="#0B1026">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FancyWeather">
+<meta property="og:title" content="FancyWeather: Mac 데스크탑을 위한 움직이는 날씨">
+<meta property="og:description" content="윈도우와 Dock에 쌓이는 눈, 비, 뇌우, 가을 낙엽과 꼬마전구를 Mac 데스크탑에서 바로 즐겨 보세요. macOS 15 이상을 위한 메뉴 막대 앱입니다.">
+<meta property="og:url" content="https://fancyweather.hiimobapps.cn/ko/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://fancyweather.hiimobapps.cn/assets/icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="/assets/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://fancyweather.hiimobapps.cn/#website", "name": "FancyWeather", "url": "https://fancyweather.hiimobapps.cn/", "inLanguage": ["en", "zh-Hans", "zh-Hant", "ja", "ko", "de", "fr", "es"]}, {"@type": "WebPage", "@id": "https://fancyweather.hiimobapps.cn/ko/#webpage", "url": "https://fancyweather.hiimobapps.cn/ko/", "name": "FancyWeather: Mac 데스크탑을 위한 움직이는 날씨", "description": "윈도우와 Dock에 쌓이는 눈, 비, 뇌우, 가을 낙엽과 꼬마전구를 Mac 데스크탑에서 바로 즐겨 보세요. macOS 15 이상을 위한 메뉴 막대 앱입니다.", "inLanguage": "ko", "isPartOf": {"@id": "https://fancyweather.hiimobapps.cn/#website"}}, {"@type": "SoftwareApplication", "name": "FancyWeather", "operatingSystem": "macOS 15.0", "applicationCategory": "LifestyleApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "hiimobapps"}}]}</script>
+</head>
+<body class="page-index">
+<canvas id="snow" aria-hidden="true"></canvas>
+<header class="bar"><div class="wrap bar-in">
+<a class="brand" href="/ko/"><img src="/assets/icon-256.png" alt="" width="32" height="32"><span>FancyWeather</span></a>
+<nav><a class="nav-feat" href="/ko/#features">기능</a><a href="/ko/support/">지원</a><a href="/ko/privacy/">개인정보</a>
+<details class="langs"><summary aria-label="언어">한국어</summary><ul><li><a href="/" hreflang="en" lang="en">English</a></li><li><a href="/zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li><li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="/ko/" hreflang="ko" lang="ko" aria-current="true">한국어</a></li><li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li></ul></details></nav>
+</div><div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></header>
+<main>
+<section class="hero"><div class="wrap hero-in">
+<img class="hero-icon" src="/assets/icon.png" alt="FancyWeather" width="160" height="160">
+<p class="kicker">Mac용 · macOS 15 이상</p>
+<h1>Mac 데스크탑을 위한 움직이는 날씨</h1>
+<p class="lead">윈도우와 Dock에 쌓이는 눈, 비, 바람, 꼬마전구를 데스크탑에서 바로 즐겨 보세요. FancyWeather는 메뉴 막대에 머물며 작업을 방해하지 않습니다.</p>
+<div class="actions"><a class="btn primary" href="https://apps.apple.com/app/id6843554553"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M16.4 12.6c0-2.4 2-3.6 2.1-3.6-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.2-1.2 3-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.5-1-2.5-4zM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4z"/></svg>Mac App Store에서 다운로드</a><a class="btn" href="/ko/support/">지원 받기</a></div>
+</div>
+<div class="ground" aria-hidden="true"></div></section>
+<section id="features" class="wrap features"><h2>눈길 닿는 곳마다 작은 날씨</h2><div class="grid"><article><span class="ico" aria-hidden="true">❄</span><h3>소복이 쌓이는 눈</h3><p>눈이 윈도우 위, Dock 위, 화면 아래쪽에 쌓입니다. 돌풍이 불면 흩날리고, 윈도우를 움직이면 눈이 흔들리다 미끄러져 떨어집니다.</p></article><article><span class="ico" aria-hidden="true">☁</span><h3>비, 바람, 폭풍</h3><p>이슬비, 번개를 동반한 뇌우, 바람에 날리는 가을 낙엽, 흘러가는 구름과 안개를 Metal로 부드럽게 렌더링합니다.</p></article><article><span class="ico" aria-hidden="true">✦</span><h3>꼬마전구</h3><p>메뉴 막대 아래에 전구가 매달려 바람에 흔들립니다. 색상 팔레트와 깜빡임 패턴을 고를 수 있고, 커서로 스치면 살랑거립니다.</p></article><article><span class="ico" aria-hidden="true">➶</span><h3>커서와 함께 노는 날씨</h3><p>커서로 쌓인 눈을 쓸어내고, 떨어지는 눈송이를 휘저어 보세요. 데스크탑의 빈 곳을 클릭하면 바람이 붑니다.</p></article><article><span class="ico" aria-hidden="true">♫</span><h3>날씨를 듣다</h3><p>실시간으로 합성하는 선택형 환경음: 비, 바람, 눈, 낙엽 소리, 번개 뒤의 천둥, 눈이 미끄러지는 소리. 직접 켜기 전까지는 꺼져 있습니다.</p></article><article><span class="ico" aria-hidden="true">◐</span><h3>배터리 걱정 없이</h3><p>배터리 사용 중, 저전력 모드, Mac이 뜨거울 때, 게임이나 제외한 앱이 맨 앞에 있을 때는 일시 정지하거나 품질을 낮춥니다. Mac이 잠기거나 잠자기 상태일 때는 멈춥니다.</p></article><article><span class="ico" aria-hidden="true">↖</span><h3>작업을 방해하지 않아요</h3><p>효과가 클릭을 막는 일은 없습니다. Dock 아이콘 없이 메뉴 막대에만 머물며, 스크린샷과 화면 녹화에서 숨길 수도 있습니다.</p></article><article><span class="ico" aria-hidden="true">✓</span><h3>권한 허용 불필요</h3><p>윈도우의 위치만 알면 되므로 화면 기록이나 손쉬운 사용 권한을 허용할 필요가 없습니다.</p></article><article><span class="ico" aria-hidden="true">文</span><h3>8개 언어 지원</h3><p>영어, 독일어, 스페인어, 프랑스어, 일본어, 한국어, 중국어 간체 및 번체를 지원합니다.</p></article></div></section>
+<section id="weather" class="wrap weather"><h2>날씨 고르기</h2><p class="lead">고요한 맑은 밤부터 몰아치는 눈보라까지, 일곱 가지 장면.</p><ul class="presets"><li class="preset p-light_snow"><span class="sky" aria-hidden="true"></span><strong>가벼운 눈</strong><em>무료</em></li><li class="preset p-clear_night"><span class="sky" aria-hidden="true"></span><strong>맑은 밤</strong><em>무료</em></li><li class="preset p-snowfall"><span class="sky" aria-hidden="true"></span><strong>함박눈</strong><em>앱 내 구입</em></li><li class="preset p-blizzard"><span class="sky" aria-hidden="true"></span><strong>눈보라</strong><em>앱 내 구입</em></li><li class="preset p-drizzle"><span class="sky" aria-hidden="true"></span><strong>이슬비</strong><em>앱 내 구입</em></li><li class="preset p-thunderstorm"><span class="sky" aria-hidden="true"></span><strong>뇌우</strong><em>앱 내 구입</em></li><li class="preset p-windy_autumn"><span class="sky" aria-hidden="true"></span><strong>바람 부는 가을</strong><em>앱 내 구입</em></li></ul>
+<p class="fine">가벼운 눈과 맑은 밤은 무료입니다. 다른 날씨는 1분 동안 미리 체험한 뒤, 선택 사항인 1회성 앱 내 구입으로 하나씩 또는 &#x27;모든 날씨&#x27;로 한 번에 잠금 해제할 수 있습니다.</p></section>
+<section class="wrap private"><div class="panel"><h2>당신의 데스크탑은 당신의 것</h2><p>계정, 광고, 분석, 추적이 없습니다. FancyWeather는 자체적으로 네트워크 요청을 보내지 않습니다. 날씨는 일기 예보가 아니라 직접 고르는 장면입니다. 눈을 쌓기 위한 윈도우 위치는 Mac에서만 읽으며, 절대 외부로 나가지 않습니다.</p><a href="/ko/privacy/">개인정보 처리방침 읽기 →</a></div></section>
+</main>
+<footer class="foot"><div class="wrap foot-in">
+<span>© 2026 hiimobapps</span>
+<span><a href="/ko/privacy/">개인정보</a> · <a href="/ko/support/">지원</a> · 문의: <a href="mailto:494763134@qq.com">494763134@qq.com</a></span>
+</div></footer>
+<script src="/assets/snow.js" defer></script>
+</body>
+</html>
