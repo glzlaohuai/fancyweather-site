@@ -40,7 +40,7 @@
   ["No network connections", ["FancyWeather does not connect to the internet on its own. It is not a weather service: the weather on your desktop is a visual scene you choose, not a forecast, so the app never needs your location."]],
   ["Window positions", ["To let snow settle on top of windows, FancyWeather asks macOS for the position and size of the windows on screen. It reads only these outlines, never what is inside a window or on your screen. The information is used in memory on your Mac and is not stored or sent anywhere.", "The Mac App Store version does not ask for Screen Recording or Accessibility permission."]],
   ["Settings", ["Your preferences, such as the weather you chose, string lights, sound and performance options, are stored locally on your Mac using standard macOS preferences. They are never sent to us."]],
-  ["Sound", ["Weather sounds are synthesized on your Mac while the effects play. FancyWeather does not use the microphone."]],
+  ["Sound", ["Weather sounds are synthesized on your Mac while the effects play."]],
   ["Purchases", ["Purchases and restores are handled by Apple through StoreKit under Apple’s terms. FancyWeather receives only the verified status of your purchase; we never see your payment details or Apple Account information."]],
   ["Children", ["FancyWeather does not knowingly collect information from anyone, including children."]],
   ["Contacting us", ["If you email us, we use your message only to reply, and you can ask us to delete it at any time: {email}."]],

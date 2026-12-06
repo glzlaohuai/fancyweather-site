@@ -40,7 +40,7 @@
   ["Aucune connexion réseau", ["FancyWeather ne se connecte pas à Internet de lui-même. Ce n’est pas un service météo : la météo sur votre bureau est une scène visuelle que vous choisissez, pas une prévision. L’app n’a donc jamais besoin de votre position."]],
   ["Position des fenêtres", ["Pour que la neige se dépose sur les fenêtres, FancyWeather demande à macOS la position et la taille des fenêtres à l’écran. Il ne lit que ces contours, jamais le contenu d’une fenêtre ou de l’écran. Ces informations sont utilisées uniquement en mémoire sur votre Mac ; elles ne sont ni enregistrées ni envoyées.", "La version du Mac App Store ne demande pas d’autorisation d’enregistrement de l’écran ni d’accessibilité."]],
   ["Réglages", ["Vos préférences, comme la météo choisie, la guirlande, le son et les options de performances, sont stockées localement sur votre Mac via les préférences standard de macOS. Elles ne nous sont jamais envoyées."]],
-  ["Son", ["Les sons météo sont synthétisés sur votre Mac pendant la lecture des effets. FancyWeather n’utilise pas le micro."]],
+  ["Son", ["Les sons météo sont synthétisés sur votre Mac pendant la lecture des effets."]],
   ["Achats", ["Les achats et leur restauration sont gérés par Apple via StoreKit, selon les conditions d’Apple. FancyWeather reçoit uniquement le statut vérifié de votre achat ; nous ne voyons jamais vos informations de paiement ni celles de votre compte Apple."]],
   ["Enfants", ["FancyWeather ne collecte sciemment aucune information sur quiconque, y compris les enfants."]],
   ["Nous contacter", ["Si vous nous écrivez, nous utilisons votre message uniquement pour vous répondre, et vous pouvez nous demander de le supprimer à tout moment : {email}."]],
